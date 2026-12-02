@@ -106,6 +106,7 @@ p {
   cursor: pointer;
   margin-top: 20px;
   transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(214, 51, 132, 0.3);
 }
 #welcomeButton:hover {
   background-color: #a61e65;

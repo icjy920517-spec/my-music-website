@@ -109,3 +109,7 @@ p {
 #welcomeButton:hover {
   background-color: #a61e65;
 }
+#welcomeButton:active {
+  background-color: #80134d;
+  transform: scale(0.96);
+}

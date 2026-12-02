@@ -110,9 +110,10 @@ p {
 }
 #welcomeButton:hover {
   background-color: #a61e65;
-  transform: scale(1.05);
+  transform: scale(1.05);  
 }
 #welcomeButton:active {
   background-color: #80134d;
   transform: scale(0.96);
+box-shadow: 0 2px 6px rgba(214, 51, 132, 0.2);  
 }

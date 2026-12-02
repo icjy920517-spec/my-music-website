@@ -106,3 +106,6 @@ p {
   cursor: pointer;
   margin-top: 20px;
 }
+#welcomeButton:hover {
+  background-color: #a61e65;
+}

@@ -96,3 +96,13 @@ p {
   width: 100%;
   max-width: 400px;
 }
+#welcomeButton {
+  background-color: #d63384;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
